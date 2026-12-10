@@ -12,7 +12,7 @@ Product slider, carousel, grid and ticker blocks for WooCommerce.
 
 == Description ==
 
-SaleMint Product Slider adds two blocks to the block editor: **Product Slider** and **Product Category Slider**. Pick which products to show, choose a carousel, grid or ticker, and set up the cards from the block sidebar. What you see in the editor is what shoppers get on the page.
+SaleMint — Product Slider adds two blocks to the block editor: **Product Slider** and **Product Category Slider**. Pick which products to show, choose a carousel, grid or ticker, and set up the cards from the block sidebar. What you see in the editor is what shoppers get on the page.
 
 There is a shortcode for classic themes and page builders too. It takes the same settings and prints the same markup.
 
