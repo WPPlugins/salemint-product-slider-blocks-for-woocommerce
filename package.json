@@ -1,0 +1,47 @@
+{
+	"name": "salemint-product-slider-blocks-for-woocommerce",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Product slider, carousel, grid and ticker blocks for WooCommerce.",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build --experimental-modules",
+		"start": "wp-scripts start --experimental-modules",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+		"format": "wp-scripts format src",
+		"size": "size-limit",
+		"test:e2e": "playwright test",
+		"test:lighthouse": "lhci autorun",
+		"e2e:server": "wp-playground-cli server --port=9410 --blueprint=tests/e2e/blueprint.json --blueprint-may-read-adjacent-files --mount=.:/wordpress/wp-content/plugins/salemint-product-slider-blocks-for-woocommerce"
+	},
+	"devDependencies": {
+		"@axe-core/playwright": "^4.14.1",
+		"@lhci/cli": "^0.16.1",
+		"@playwright/test": "^1.65.2",
+		"@size-limit/file": "^14.3.0",
+		"@wordpress/scripts": "^37.2.0",
+		"@wp-playground/cli": "^3.1.67",
+		"size-limit": "^14.3.0"
+	},
+	"size-limit": [
+		{
+			"name": "Front-end CSS",
+			"path": "build/blocks/product-slider/style-index.css",
+			"limit": "8 kB",
+			"gzip": true
+		},
+		{
+			"name": "Front-end CSS (RTL)",
+			"path": "build/blocks/product-slider/style-index-rtl.css",
+			"limit": "8 kB",
+			"gzip": true
+		},
+		{
+			"name": "View module",
+			"path": "build/view/index.js",
+			"limit": "12 kB",
+			"gzip": true
+		}
+	]
+}

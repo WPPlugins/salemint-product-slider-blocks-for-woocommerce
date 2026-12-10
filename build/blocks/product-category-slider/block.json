@@ -1,0 +1,301 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "salemint/product-category-slider",
+  "version": "1.0.0",
+  "title": "Product Category Slider",
+  "category": "woocommerce",
+  "icon": "category",
+  "description": "Show WooCommerce product categories as a carousel or grid.",
+  "keywords": [
+    "categories",
+    "carousel",
+    "slider",
+    "grid"
+  ],
+  "textdomain": "salemint-product-slider-blocks-for-woocommerce",
+  "attributes": {
+    "sliderId": {
+      "type": "string",
+      "default": ""
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "headingLevel": {
+      "type": "integer",
+      "default": 2
+    },
+    "alignItems": {
+      "type": "string",
+      "default": "start"
+    },
+    "pauseOnHover": {
+      "type": "boolean",
+      "default": true
+    },
+    "pauseButton": {
+      "type": "boolean",
+      "default": true
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplayDelay": {
+      "type": "integer",
+      "default": 4000
+    },
+    "speed": {
+      "type": "integer",
+      "default": 400
+    },
+    "loop": {
+      "type": "string",
+      "default": "rewind"
+    },
+    "slidesToScroll": {
+      "type": "integer",
+      "default": 0
+    },
+    "centerMode": {
+      "type": "boolean",
+      "default": false
+    },
+    "centerPeek": {
+      "type": "integer",
+      "default": 48
+    },
+    "freeMode": {
+      "type": "boolean",
+      "default": false
+    },
+    "draggable": {
+      "type": "boolean",
+      "default": true
+    },
+    "mouseWheel": {
+      "type": "boolean",
+      "default": false
+    },
+    "adaptiveHeight": {
+      "type": "boolean",
+      "default": false
+    },
+    "effect": {
+      "type": "string",
+      "default": "slide"
+    },
+    "navigation": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": [
+        "arrows",
+        "dots"
+      ]
+    },
+    "arrowsPosition": {
+      "type": "string",
+      "default": "sides-inside"
+    },
+    "arrowsStyle": {
+      "type": "string",
+      "default": "circle"
+    },
+    "arrowsSize": {
+      "type": "integer",
+      "default": 40
+    },
+    "dotsStyle": {
+      "type": "string",
+      "default": "dot"
+    },
+    "arrowsColor": {
+      "type": "string",
+      "default": ""
+    },
+    "arrowsBackground": {
+      "type": "string",
+      "default": ""
+    },
+    "arrowsHoverColor": {
+      "type": "string",
+      "default": ""
+    },
+    "arrowsHoverBackground": {
+      "type": "string",
+      "default": ""
+    },
+    "dotsColor": {
+      "type": "string",
+      "default": ""
+    },
+    "dotsActiveColor": {
+      "type": "string",
+      "default": ""
+    },
+    "columns": {
+      "type": "integer"
+    },
+    "columnsTablet": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "columnsMobile": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "gap": {
+      "type": "integer",
+      "default": 24
+    },
+    "gapTablet": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "default": 16
+    },
+    "gapMobile": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "default": 12
+    },
+    "peek": {
+      "type": "number",
+      "default": 0
+    },
+    "peekMobile": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "default": 0.15
+    },
+    "layout": {
+      "type": "string",
+      "default": "carousel"
+    },
+    "categorySource": {
+      "type": "string",
+      "default": "top-level"
+    },
+    "parentCategory": {
+      "type": "integer",
+      "default": 0
+    },
+    "useCurrentCategory": {
+      "type": "boolean",
+      "default": false
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "default": []
+    },
+    "hideEmpty": {
+      "type": "boolean",
+      "default": true
+    },
+    "hideNoImage": {
+      "type": "boolean",
+      "default": false
+    },
+    "excludeDefault": {
+      "type": "boolean",
+      "default": true
+    },
+    "orderBy": {
+      "type": "string",
+      "default": "menu_order"
+    },
+    "order": {
+      "type": "string",
+      "default": "asc"
+    },
+    "limit": {
+      "type": "integer",
+      "default": 12
+    },
+    "categoryTemplate": {
+      "type": "string"
+    },
+    "showImage": {
+      "type": "boolean",
+      "default": true
+    },
+    "showName": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCount": {
+      "type": "boolean",
+      "default": true
+    },
+    "showDescription": {
+      "type": "boolean",
+      "default": false
+    },
+    "countFormat": {
+      "type": "string",
+      "default": "text"
+    },
+    "imageSize": {
+      "type": "string",
+      "default": "woocommerce_thumbnail"
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "className": true,
+    "html": false,
+    "color": {
+      "background": true,
+      "text": true,
+      "link": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "__experimentalBorder": {
+      "radius": true,
+      "width": true,
+      "color": true
+    },
+    "shadow": true,
+    "interactivity": true
+  },
+  "example": {
+    "attributes": {
+      "limit": 4
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "file:./index.css",
+    "salemint-product-slider"
+  ],
+  "viewScriptModule": "@salemint/product-slider",
+  "render": "file:./render.php"
+}

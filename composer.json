@@ -1,0 +1,47 @@
+{
+    "name": "istiaqnirab/salemint-product-slider-blocks-for-woocommerce",
+    "description": "Product Slider Blocks for WooCommerce",
+    "type": "wordpress-plugin",
+    "license": "GPLv2",
+    "authors": [
+        {
+            "name": "Istiaq Nirab",
+            "email": "hello@salemint.io"
+        }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": ">=8.0"
+    },
+    "require-dev": {
+        "wp-coding-standards/wpcs": "^3.1",
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+        "phpcompatibility/phpcompatibility-wp": "^2.1",
+        "phpunit/phpunit": "^9.6",
+        "yoast/phpunit-polyfills": "^2.0"
+    },
+    "scripts": {
+        "lint": "phpcs",
+        "lint:fix": "phpcbf",
+        "test": "phpunit"
+    },
+    "autoload": {
+        "psr-4": {
+            "SaleMint\\ProductSlider\\": "includes/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SaleMint\\ProductSlider\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        },
+        "platform": {
+            "php": "8.0.30"
+        }
+    }
+}

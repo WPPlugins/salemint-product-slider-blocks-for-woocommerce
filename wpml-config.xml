@@ -1,0 +1,56 @@
+<wpml-config>
+	<gutenberg-blocks>
+		<gutenberg-block type="salemint/product-slider" translate="1">
+			<key name="heading" />
+			<key name="emptyMessage" />
+			<key name="addToCartText" />
+			<key name="tabsAllLabel" />
+			<key name="relatedTo" type="post-ids" sub-type="product" />
+			<key name="productIds">
+				<key name="*" type="post-ids" sub-type="product" />
+			</key>
+			<key name="excludeIds">
+				<key name="*" type="post-ids" sub-type="product" />
+			</key>
+			<key name="categories">
+				<key name="*" type="taxonomy-ids" sub-type="product_cat" />
+			</key>
+			<key name="excludeCategories">
+				<key name="*" type="taxonomy-ids" sub-type="product_cat" />
+			</key>
+			<key name="tabsTerms">
+				<key name="*" type="taxonomy-ids" sub-type="product_cat" />
+			</key>
+			<key name="tags">
+				<key name="*" type="taxonomy-ids" sub-type="product_tag" />
+			</key>
+			<key name="excludeTags">
+				<key name="*" type="taxonomy-ids" sub-type="product_tag" />
+			</key>
+		</gutenberg-block>
+		<gutenberg-block type="salemint/product-category-slider" translate="1">
+			<key name="heading" />
+			<key name="parentCategory" type="taxonomy-ids" sub-type="product_cat" />
+			<key name="categories">
+				<key name="*" type="taxonomy-ids" sub-type="product_cat" />
+			</key>
+		</gutenberg-block>
+	</gutenberg-blocks>
+	<shortcodes>
+		<shortcode>
+			<tag>salemint_product_slider</tag>
+			<attributes>
+				<attribute>heading</attribute>
+				<attribute>empty_message</attribute>
+				<attribute>add_to_cart_text</attribute>
+				<attribute>tabs_all_label</attribute>
+			</attributes>
+		</shortcode>
+		<shortcode>
+			<tag>salemint_product_category_slider</tag>
+			<attributes>
+				<attribute>heading</attribute>
+			</attributes>
+		</shortcode>
+	</shortcodes>
+</wpml-config>
